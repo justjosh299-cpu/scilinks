@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Downloads | UMCAT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+  
+</header>
+
+
+  <!-- Navigation Bar -->
+  <header>
+    <img src="logo.png" alt="Website Logo" class="logo">
+    <div class="container nav">
+      <h1 class="logo"><h1>UMCAT</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="mission.html">Mission</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html" class="active">Sign Up</a></li>
+         
+        </ul>
+      </nav>
+   
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to SCILINKS Downloads page</h1>
+      <p>Printer and scanner Technologyies Development</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+  
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2>Download Printer software</h2>
+       <h4>EPSON L3210 RESET <button onclick="startDownloadS()" class="lin">Download</button></h4>
+       <h4>EPSON L3210 PINT DRIVER<button onclick="startDownloadP()" class="lin">Download</button></h4> 
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="section bg-light" id="mission">
+    <div class="container">
+      <h2>Download Resetter</h2>
+      <p><div id="popup-overlay" class="popup-overlay">
+    <div class="popup">
+     
+      <button onclick="startDownload()">Download File</button>
+      <br />
+     
+    </div>
+  </div>
+
+  <script>
+      // Download handler   epsonscan utility
+    function startDownloadS() {
+      // Replace 'your-file.exe' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/EpsonScan2_L3210_67810_41_Signed.exe';
+      link.download = 'EPSON SCAN.exe';
+      link.click();
+    }
+
+       // Download handler   printer driver
+    function startDownloadP() {
+      // Replace 'your-file.pdf' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/L3210_64bit_v38000_2.exe';
+      link.download = ' EPSON L3210 PRINT DRIVER';
+      link.click();
+    }
+    
+    
+
+       // Download handler   1.0.1
+    function startDownloadA() {
+      // Replace 'your-file.zip' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/EPSON RESETL1210, L3210, L3250, L3251, L3260, L5290 RAW 1.0.1.zip';
+      link.download = 'EPSON RESETL1210.zip';
+      link.click();
+    }
+
+     // Download handler  1.0.1.2
+    function startDownloadB() {
+      // Replace 'your-file.zip' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/EPSON RESETL1210, L3210, L3250, L3251, L3260, L5290 RAW 1.0.1.2.zip';
+      link.download = 'EPSON RESET L1210.zip';
+      link.click();
+    }
+
+    
+
+       // Download handler   resseter 1.1.1.1
+    function startDownloadC() {
+      // Replace 'your-file.pdf' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/EPSON RESETL1210, L3210, L3250, L3251, L3260, L5290 RAW 1.0.1.1.zip';
+      link.download = ' Epson RESET L3251.zip';
+      link.click();
+    }
+
+
+     // Download handler   resseter 1.0.1.1
+    function startDownloadD() {
+      // Replace 'your-file.pdf' with your actual file path
+      const link = document.createElement('a');
+      link.href = 'download files/EPSON RESETL1210, L3210, L3250, L3251, L3260, L5290 RAW 1.0.1.1.zip';
+      link.download = ' Epson RESET L3250.zip';
+      link.click();
+    }
+
+  </script>
+
+
+         <h4>EPSON L3210 RESET<button onclick="startDownloadA()" class="lin">Download</button></h4>
+        <h4>IEPSON L3250 RESET<button onclick="startDownloadB()" class="lin">Download</button></h4>
+        <h4>IEPSON L3251 RESET<button onclick="startDownloadC()" class="lin">Download</button></h4>
+        <h4>IEPSON L1210 RESET<button onclick="startDownloadD()" class="lin">Download</button></h4>
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: justjosh299@gmail.com</p>
+      <p>Phone: +256 778 5088 02</p>
+      <p>Address: soroti uganda</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 UMCAT. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
